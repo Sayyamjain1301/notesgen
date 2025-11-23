@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+apps/api/.venv/
+__pycache__/
+apps/api/data/uploads/
+apps/api/data/summaries/
+*.env
+apps/api/.env
+apps/web/.env.local
